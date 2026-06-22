@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StepOpen</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif;
+        line-height: 1.8;
+        color: #1c1c1e;
+        background: #fff;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+      }
+      .wrap { max-width: 520px; padding: 40px 24px; text-align: center; }
+      h1 { font-size: 30px; margin: 0 0 6px; }
+      p.tag { color: #8a8a8e; margin: 0 0 32px; }
+      .links { display: flex; flex-direction: column; gap: 12px; }
+      a.btn {
+        display: block;
+        padding: 15px;
+        border: 1px solid #e3e3e6;
+        border-radius: 14px;
+        text-decoration: none;
+        color: #1c1c1e;
+        font-weight: 600;
+        font-size: 16px;
+      }
+      footer { margin-top: 36px; color: #b0b0b5; font-size: 13px; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #ececec; background: #000; }
+        a.btn { color: #ececec; border-color: #2c2c2e; }
+        p.tag, footer { color: #8a8a8e; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>StepOpen</h1>
+      <p class="tag">歩いて、ひらく。</p>
+      <div class="links">
+        <a class="btn" href="./privacy.html">プライバシーポリシー</a>
+        <a class="btn" href="./terms.html">利用規約</a>
+      </div>
+      <footer>© 2026 StepOpen</footer>
+    </main>
+  </body>
+</html>
