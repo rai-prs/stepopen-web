@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>利用規約｜StepOpen</title>
+    <title>Terms of Use / 利用規約｜StepOpen</title>
     <meta name="robots" content="index,follow" />
     <style>
       :root { color-scheme: light dark; }
@@ -27,73 +27,168 @@
       .lead { color: #3a3a3c; }
       strong { font-weight: 600; }
       footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ececec; color: #8a8a8e; font-size: 13px; }
+      .langbar { display: flex; gap: 8px; margin: 0 0 28px; }
+      .langbar button {
+        font: inherit; font-size: 13px; cursor: pointer; padding: 5px 13px; border-radius: 999px;
+        border: 1px solid #d1d1d6; background: transparent; color: #3a3a3c;
+      }
+      .langbar button[aria-pressed="true"] { background: #1c1c1e; color: #fff; border-color: #1c1c1e; }
+      [data-lang] { display: none; }
+      [data-lang].active { display: block; }
       @media (prefers-color-scheme: dark) {
         body { color: #ececec; background: #000; }
         .meta, footer { color: #8a8a8e; }
         .lead { color: #c7c7cc; }
         footer { border-top-color: #1c1c1e; }
         a { color: #34c759; }
+        .langbar button { border-color: #3a3a3c; color: #c7c7cc; }
+        .langbar button[aria-pressed="true"] { background: #fff; color: #000; border-color: #fff; }
       }
     </style>
   </head>
   <body>
     <main class="wrap">
-      <h1>利用規約</h1>
-      <p class="meta">最終更新日: 2026年6月22日</p>
+      <div class="langbar">
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+        <button type="button" data-set="ja" aria-pressed="false">日本語</button>
+      </div>
 
-      <p class="lead">
-        本利用規約（以下「本規約」）は、StepOpen（以下「本アプリ」）の利用条件を定めるものです。
-        本アプリをご利用いただくことで、本規約に同意したものとみなします。
-      </p>
+      <section data-lang="en">
+        <h1>Terms of Use</h1>
+        <p class="meta">Last updated: June 22, 2026</p>
 
-      <h2>1. サービス内容</h2>
-      <p>
-        本アプリは、利用者が選んだアプリを一時的にロックし、目標の歩数に到達することでロックを解除する、
-        デジタル習慣づくりを支援するアプリです。歩数の判定にはヘルスケア（HealthKit）、ロックにはスクリーンタイム（Family Controls）を利用します。
-      </p>
+        <p class="lead">
+          These Terms of Use (the “Terms”) set out the conditions for using StepOpen (the “App”).
+          By using the App, you are deemed to have agreed to these Terms.
+        </p>
 
-      <h2>2. サブスクリプション（StepOpen Pro）</h2>
-      <ul>
-        <li>本アプリの一部機能（アプリ無制限・カスタム歩数・スケジュール・詳細インサイト・ストリクトモード等）は、有料サブスクリプション「StepOpen Pro」で提供されます。</li>
-        <li>料金は、<strong>月額プラン ¥600 / 年額プラン ¥4,800</strong> です（価格は変更される場合があります。変更は事前に告知します）。</li>
-        <li>新規のお客様には<strong>7日間の無料トライアル</strong>を提供します。トライアル期間中に解約された場合、料金は発生しません。</li>
-        <li>サブスクリプションは<strong>自動更新</strong>されます。現在の期間終了の24時間前までに自動更新をオフにしない限り、自動的に更新され、お客様の Apple アカウントに更新料金が請求されます。</li>
-        <li>購入の管理・解約は、お客様の<strong>App Store アカウント設定</strong>からいつでも行えます。解約は次回更新分から適用され、すでに支払われた料金の返金は原則行いません（返金は Apple のポリシーに従います）。</li>
-        <li>お支払いは、購入確定時にお客様の Apple アカウントへ請求されます。</li>
-      </ul>
+        <h2>1. The service</h2>
+        <p>
+          The App helps you build digital habits by temporarily locking apps you choose and unlocking
+          them when you reach a target step count. It uses Health (HealthKit) to measure steps and
+          Screen Time (Family Controls) to lock apps.
+        </p>
 
-      <h2>3. 健康に関する免責</h2>
-      <p>
-        本アプリは医療・健康に関する助言を提供するものではありません。歩数目標はご自身の体調に合わせて無理のない範囲で設定してください。
-        体調に不安がある場合は、運動を行う前に医師にご相談ください。本アプリの利用により生じた健康上の問題について、当方は責任を負いません。
-      </p>
+        <h2>2. Subscription (StepOpen Pro)</h2>
+        <ul>
+          <li>Some features of the App (unlimited apps, custom step goals, schedules, detailed insights, Strict Mode, etc.) are provided through the paid subscription “StepOpen Pro.”</li>
+          <li>The price is <strong>¥600 for the monthly plan / ¥4,800 for the yearly plan</strong> (prices are subject to change; we will give advance notice of any change).</li>
+          <li>New customers receive a <strong>7-day free trial</strong>. If you cancel during the trial, you will not be charged.</li>
+          <li>The subscription <strong>renews automatically</strong>. Unless you turn off auto-renewal at least 24 hours before the end of the current period, it renews automatically and your Apple Account is charged the renewal fee.</li>
+          <li>You can manage or cancel your purchase anytime in your <strong>App Store account settings</strong>. Cancellation takes effect from the next renewal; fees already paid are generally non-refundable (refunds follow Apple's policy).</li>
+          <li>Payment is charged to your Apple Account when the purchase is confirmed.</li>
+        </ul>
 
-      <h2>4. 禁止事項</h2>
-      <p>本アプリの複製・改変・リバースエンジニアリング、法令や公序良俗に反する利用、その他本アプリの運営を妨げる行為を禁止します。</p>
+        <h2>3. Health disclaimer</h2>
+        <p>
+          The App does not provide medical or health advice. Please set step goals within a range that is
+          comfortable for your own condition. If you have any concerns about your health, consult a doctor
+          before exercising. We are not responsible for any health problems arising from use of the App.
+        </p>
 
-      <h2>5. 免責事項</h2>
-      <p>
-        本アプリは現状有姿で提供され、特定目的への適合性等を保証するものではありません。
-        ヘルスケアやスクリーンタイムの仕様変更、OS のアップデート等により機能が利用できなくなる場合があります。
-        本アプリの利用に起因してお客様に生じた損害について、当方は法令で認められる範囲で責任を負いません。
-      </p>
+        <h2>4. Prohibited conduct</h2>
+        <p>Copying, modifying, or reverse-engineering the App, using it in violation of laws or public order and morals, and any other act that interferes with the operation of the App are prohibited.</p>
 
-      <h2>6. 知的財産</h2>
-      <p>本アプリおよび関連するデザイン・名称等に関する権利は、当方または正当な権利者に帰属します。</p>
+        <h2>5. Disclaimer</h2>
+        <p>
+          The App is provided “as is,” without warranty of fitness for a particular purpose or the like.
+          Features may become unavailable due to changes in Health or Screen Time, OS updates, and similar events.
+          We are liable for damages arising from your use of the App only to the extent permitted by law.
+        </p>
 
-      <h2>7. 規約の変更</h2>
-      <p>当方は、必要に応じて本規約を変更することがあります。変更後の規約は、本ページに掲載した時点で効力を生じます。</p>
+        <h2>6. Intellectual property</h2>
+        <p>Rights to the App and its related designs, names, and the like belong to us or the rightful owners.</p>
 
-      <h2>8. 準拠法・裁判管轄</h2>
-      <p>本規約は日本法に準拠し、本アプリに関して紛争が生じた場合は、当方の所在地を管轄する裁判所を専属的合意管轄とします。</p>
+        <h2>7. Changes to these terms</h2>
+        <p>We may change these Terms as necessary. The revised Terms take effect when posted on this page.</p>
 
-      <h2>9. お問い合わせ</h2>
-      <p>
-        本規約に関するお問い合わせは、以下までご連絡ください。<br />
-        メール: <a href="mailto:118takumisirai@gmail.com">118takumisirai@gmail.com</a>
-      </p>
+        <h2>8. Governing law and jurisdiction</h2>
+        <p>These Terms are governed by the laws of Japan. If a dispute arises regarding the App, the court with jurisdiction over our location shall be the exclusive agreed court of first instance.</p>
 
-      <footer>StepOpen — 歩いて、ひらく。</footer>
+        <h2>9. Contact</h2>
+        <p>
+          For questions about these Terms, please contact us:<br />
+          Email: <a href="mailto:118takumisirai@gmail.com">118takumisirai@gmail.com</a>
+        </p>
+      </section>
+
+      <section data-lang="ja">
+        <h1>利用規約</h1>
+        <p class="meta">最終更新日: 2026年6月22日</p>
+
+        <p class="lead">
+          本利用規約（以下「本規約」）は、StepOpen（以下「本アプリ」）の利用条件を定めるものです。
+          本アプリをご利用いただくことで、本規約に同意したものとみなします。
+        </p>
+
+        <h2>1. サービス内容</h2>
+        <p>
+          本アプリは、利用者が選んだアプリを一時的にロックし、目標の歩数に到達することでロックを解除する、
+          デジタル習慣づくりを支援するアプリです。歩数の判定にはヘルスケア（HealthKit）、ロックにはスクリーンタイム（Family Controls）を利用します。
+        </p>
+
+        <h2>2. サブスクリプション（StepOpen Pro）</h2>
+        <ul>
+          <li>本アプリの一部機能（アプリ無制限・カスタム歩数・スケジュール・詳細インサイト・ストリクトモード等）は、有料サブスクリプション「StepOpen Pro」で提供されます。</li>
+          <li>料金は、<strong>月額プラン ¥600 / 年額プラン ¥4,800</strong> です（価格は変更される場合があります。変更は事前に告知します）。</li>
+          <li>新規のお客様には<strong>7日間の無料トライアル</strong>を提供します。トライアル期間中に解約された場合、料金は発生しません。</li>
+          <li>サブスクリプションは<strong>自動更新</strong>されます。現在の期間終了の24時間前までに自動更新をオフにしない限り、自動的に更新され、お客様の Apple アカウントに更新料金が請求されます。</li>
+          <li>購入の管理・解約は、お客様の<strong>App Store アカウント設定</strong>からいつでも行えます。解約は次回更新分から適用され、すでに支払われた料金の返金は原則行いません（返金は Apple のポリシーに従います）。</li>
+          <li>お支払いは、購入確定時にお客様の Apple アカウントへ請求されます。</li>
+        </ul>
+
+        <h2>3. 健康に関する免責</h2>
+        <p>
+          本アプリは医療・健康に関する助言を提供するものではありません。歩数目標はご自身の体調に合わせて無理のない範囲で設定してください。
+          体調に不安がある場合は、運動を行う前に医師にご相談ください。本アプリの利用により生じた健康上の問題について、当方は責任を負いません。
+        </p>
+
+        <h2>4. 禁止事項</h2>
+        <p>本アプリの複製・改変・リバースエンジニアリング、法令や公序良俗に反する利用、その他本アプリの運営を妨げる行為を禁止します。</p>
+
+        <h2>5. 免責事項</h2>
+        <p>
+          本アプリは現状有姿で提供され、特定目的への適合性等を保証するものではありません。
+          ヘルスケアやスクリーンタイムの仕様変更、OS のアップデート等により機能が利用できなくなる場合があります。
+          本アプリの利用に起因してお客様に生じた損害について、当方は法令で認められる範囲で責任を負いません。
+        </p>
+
+        <h2>6. 知的財産</h2>
+        <p>本アプリおよび関連するデザイン・名称等に関する権利は、当方または正当な権利者に帰属します。</p>
+
+        <h2>7. 規約の変更</h2>
+        <p>当方は、必要に応じて本規約を変更することがあります。変更後の規約は、本ページに掲載した時点で効力を生じます。</p>
+
+        <h2>8. 準拠法・裁判管轄</h2>
+        <p>本規約は日本法に準拠し、本アプリに関して紛争が生じた場合は、当方の所在地を管轄する裁判所を専属的合意管轄とします。</p>
+
+        <h2>9. お問い合わせ</h2>
+        <p>
+          本規約に関するお問い合わせは、以下までご連絡ください。<br />
+          メール: <a href="mailto:118takumisirai@gmail.com">118takumisirai@gmail.com</a>
+        </p>
+      </section>
+
+      <footer>StepOpen — 歩いて、ひらく。 / Walk to unlock.</footer>
     </main>
+
+    <script>
+      (function () {
+        var buttons = document.querySelectorAll(".langbar button");
+        function setLang(lang) {
+          document.documentElement.lang = lang;
+          document.querySelectorAll("[data-lang]").forEach(function (s) {
+            s.classList.toggle("active", s.getAttribute("data-lang") === lang);
+          });
+          buttons.forEach(function (b) {
+            b.setAttribute("aria-pressed", b.getAttribute("data-set") === lang ? "true" : "false");
+          });
+        }
+        buttons.forEach(function (b) {
+          b.addEventListener("click", function () { setLang(b.getAttribute("data-set")); });
+        });
+        setLang((navigator.language || "en").toLowerCase().indexOf("ja") === 0 ? "ja" : "en");
+      })();
+    </script>
   </body>
 </html>

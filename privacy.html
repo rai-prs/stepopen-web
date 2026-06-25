@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>プライバシーポリシー｜StepOpen</title>
+    <title>Privacy Policy / プライバシーポリシー｜StepOpen</title>
     <meta name="robots" content="index,follow" />
     <style>
       :root { color-scheme: light dark; }
@@ -27,78 +27,150 @@
       .lead { color: #3a3a3c; }
       strong { font-weight: 600; }
       footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ececec; color: #8a8a8e; font-size: 13px; }
+      .langbar { display: flex; gap: 8px; margin: 0 0 28px; }
+      .langbar button {
+        font: inherit; font-size: 13px; cursor: pointer; padding: 5px 13px; border-radius: 999px;
+        border: 1px solid #d1d1d6; background: transparent; color: #3a3a3c;
+      }
+      .langbar button[aria-pressed="true"] { background: #1c1c1e; color: #fff; border-color: #1c1c1e; }
+      [data-lang] { display: none; }
+      [data-lang].active { display: block; }
       @media (prefers-color-scheme: dark) {
         body { color: #ececec; background: #000; }
         .meta, footer { color: #8a8a8e; }
         .lead { color: #c7c7cc; }
         footer { border-top-color: #1c1c1e; }
         a { color: #34c759; }
+        .langbar button { border-color: #3a3a3c; color: #c7c7cc; }
+        .langbar button[aria-pressed="true"] { background: #fff; color: #000; border-color: #fff; }
       }
     </style>
   </head>
   <body>
     <main class="wrap">
-      <h1>プライバシーポリシー</h1>
-      <p class="meta">最終更新日: 2026年6月22日</p>
+      <div class="langbar">
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+        <button type="button" data-set="ja" aria-pressed="false">日本語</button>
+      </div>
 
-      <p class="lead">
-        StepOpen（以下「本アプリ」）は、利用者のプライバシーを最優先に設計されています。
-        本アプリは、歩数やロック対象アプリの設定といった機微な情報を<strong>原則として端末内のみで処理し、外部のサーバーに送信しません</strong>。
-        本ポリシーは、本アプリが取り扱う情報とその目的を説明します。
-      </p>
+      <section data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last updated: June 22, 2026</p>
 
-      <h2>1. 取得・利用する情報</h2>
-      <ul>
-        <li>
-          <strong>歩数データ（ヘルスケア / HealthKit）</strong>：解除条件の達成判定のために、当日および過去の歩数を
-          <strong>読み取り専用</strong>で利用します。歩数はヘルスケアへ書き込みせず、端末内で処理し、外部送信・第三者提供は行いません。
-        </li>
-        <li>
-          <strong>ロック対象アプリの選択（スクリーンタイム / Family Controls）</strong>：ロックするアプリは、Apple が提供する仕組みにより
-          <strong>不透明な識別子（トークン）</strong>として端末内に保存されます。開発者は「どのアプリを選んだか」を知ることができず、この情報も外部送信しません。
-        </li>
-        <li>
-          <strong>アプリ内の設定</strong>：解除歩数の目標、通知設定などは端末内（およびお客様の iCloud バックアップ）にのみ保存されます。
-        </li>
-        <li>
-          <strong>通知</strong>：朝のリマインダー等は端末内でスケジュールされ、外部に内容を送信しません。
-        </li>
-        <li>
-          <strong>購入・サブスクリプション情報</strong>：決済は Apple（App Store）が処理します。本アプリはお客様のカード番号等の決済情報を受け取りません。
-        </li>
-      </ul>
+        <p class="lead">
+          StepOpen (the “App”) is designed with your privacy first. As a rule, the App processes
+          sensitive information such as your steps and your choice of locked apps
+          <strong>on your device only, and does not send it to any external server</strong>.
+          This policy explains what information the App handles and why.
+        </p>
 
-      <h2>2. 利用解析について</h2>
-      <p>
-        現在、本アプリは個人を特定する情報や健康データを収集・送信していません。
-        将来、サービス改善のために<strong>個人を特定しない匿名の利用統計</strong>（例：機能の利用回数）を取得する場合がありますが、
-        その場合でも<strong>歩数などの健康データや、ロック対象アプリの内容は一切含めません</strong>。
-      </p>
+        <h2>1. Information we collect and use</h2>
+        <ul>
+          <li><strong>Step data (Health / HealthKit)</strong>: To determine whether unlock conditions are met, the App reads your step counts for today and past days, <strong>read-only</strong>. It does not write to Health, processes the data on your device, and does not transmit it or share it with third parties.</li>
+          <li><strong>Choice of locked apps (Screen Time / Family Controls)</strong>: The apps you lock are stored on your device as <strong>opaque identifiers (tokens)</strong> provided by Apple's framework. The developer cannot tell which apps you chose, and this information is not transmitted.</li>
+          <li><strong>In-app settings</strong>: Your unlock step goals, notification settings, and the like are stored only on your device (and your iCloud backup).</li>
+          <li><strong>Notifications</strong>: Reminders such as the morning reminder are scheduled on your device; their contents are not sent externally.</li>
+          <li><strong>Purchase and subscription information</strong>: Payments are processed by Apple (the App Store). The App does not receive payment details such as your card number.</li>
+        </ul>
 
-      <h2>3. 第三者への提供</h2>
-      <p>本アプリは、法令に基づく場合を除き、お客様の情報を第三者に販売・提供しません。</p>
+        <h2>2. Usage analytics</h2>
+        <p>
+          Currently, the App does not collect or transmit personally identifiable information or health data.
+          In the future, to improve the service, we may collect <strong>anonymous usage statistics that do not identify you</strong>
+          (for example, how often a feature is used). Even then, we will
+          <strong>never include health data such as your steps, or the contents of your locked apps</strong>.
+        </p>
 
-      <h2>4. データの保存と削除</h2>
-      <p>
-        本アプリが扱うデータは端末内に保存されます。本アプリを削除すると、アプリが端末内に保存した設定は削除されます。
-        ヘルスケアに記録された歩数自体は Apple のヘルスケアアプリで管理され、本アプリの削除では消えません。
-      </p>
+        <h2>3. Sharing with third parties</h2>
+        <p>Except where required by law, the App does not sell or provide your information to third parties.</p>
 
-      <h2>5. お子様のプライバシー</h2>
-      <p>本アプリは特定の個人情報を収集しないため、年齢を問わず安心してご利用いただけます。</p>
+        <h2>4. Data storage and deletion</h2>
+        <p>
+          The data the App handles is stored on your device. Deleting the App removes the settings it stored on your device.
+          The step data recorded in Health is managed by Apple's Health app and is not removed by deleting the App.
+        </p>
 
-      <h2>6. 本ポリシーの変更</h2>
-      <p>
-        本ポリシーは、機能の追加や法令の変更に応じて改定することがあります。重要な変更がある場合は、本ページの更新により周知します。
-      </p>
+        <h2>5. Children's privacy</h2>
+        <p>Because the App does not collect specific personal information, it can be used with peace of mind regardless of age.</p>
 
-      <h2>7. お問い合わせ</h2>
-      <p>
-        本ポリシーに関するお問い合わせは、以下までご連絡ください。<br />
-        メール: <a href="mailto:118takumisirai@gmail.com">118takumisirai@gmail.com</a>
-      </p>
+        <h2>6. Changes to this policy</h2>
+        <p>This policy may be revised in response to new features or changes in the law. If there are significant changes, we will let you know by updating this page.</p>
 
-      <footer>StepOpen — 歩いて、ひらく。</footer>
+        <h2>7. Contact</h2>
+        <p>
+          For questions about this policy, please contact us:<br />
+          Email: <a href="mailto:118takumisirai@gmail.com">118takumisirai@gmail.com</a>
+        </p>
+      </section>
+
+      <section data-lang="ja">
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">最終更新日: 2026年6月22日</p>
+
+        <p class="lead">
+          StepOpen（以下「本アプリ」）は、利用者のプライバシーを最優先に設計されています。
+          本アプリは、歩数やロック対象アプリの設定といった機微な情報を<strong>原則として端末内のみで処理し、外部のサーバーに送信しません</strong>。
+          本ポリシーは、本アプリが取り扱う情報とその目的を説明します。
+        </p>
+
+        <h2>1. 取得・利用する情報</h2>
+        <ul>
+          <li><strong>歩数データ（ヘルスケア / HealthKit）</strong>：解除条件の達成判定のために、当日および過去の歩数を<strong>読み取り専用</strong>で利用します。歩数はヘルスケアへ書き込みせず、端末内で処理し、外部送信・第三者提供は行いません。</li>
+          <li><strong>ロック対象アプリの選択（スクリーンタイム / Family Controls）</strong>：ロックするアプリは、Apple が提供する仕組みにより<strong>不透明な識別子（トークン）</strong>として端末内に保存されます。開発者は「どのアプリを選んだか」を知ることができず、この情報も外部送信しません。</li>
+          <li><strong>アプリ内の設定</strong>：解除歩数の目標、通知設定などは端末内（およびお客様の iCloud バックアップ）にのみ保存されます。</li>
+          <li><strong>通知</strong>：朝のリマインダー等は端末内でスケジュールされ、外部に内容を送信しません。</li>
+          <li><strong>購入・サブスクリプション情報</strong>：決済は Apple（App Store）が処理します。本アプリはお客様のカード番号等の決済情報を受け取りません。</li>
+        </ul>
+
+        <h2>2. 利用解析について</h2>
+        <p>
+          現在、本アプリは個人を特定する情報や健康データを収集・送信していません。
+          将来、サービス改善のために<strong>個人を特定しない匿名の利用統計</strong>（例：機能の利用回数）を取得する場合がありますが、
+          その場合でも<strong>歩数などの健康データや、ロック対象アプリの内容は一切含めません</strong>。
+        </p>
+
+        <h2>3. 第三者への提供</h2>
+        <p>本アプリは、法令に基づく場合を除き、お客様の情報を第三者に販売・提供しません。</p>
+
+        <h2>4. データの保存と削除</h2>
+        <p>
+          本アプリが扱うデータは端末内に保存されます。本アプリを削除すると、アプリが端末内に保存した設定は削除されます。
+          ヘルスケアに記録された歩数自体は Apple のヘルスケアアプリで管理され、本アプリの削除では消えません。
+        </p>
+
+        <h2>5. お子様のプライバシー</h2>
+        <p>本アプリは特定の個人情報を収集しないため、年齢を問わず安心してご利用いただけます。</p>
+
+        <h2>6. 本ポリシーの変更</h2>
+        <p>本ポリシーは、機能の追加や法令の変更に応じて改定することがあります。重要な変更がある場合は、本ページの更新により周知します。</p>
+
+        <h2>7. お問い合わせ</h2>
+        <p>
+          本ポリシーに関するお問い合わせは、以下までご連絡ください。<br />
+          メール: <a href="mailto:118takumisirai@gmail.com">118takumisirai@gmail.com</a>
+        </p>
+      </section>
+
+      <footer>StepOpen — 歩いて、ひらく。 / Walk to unlock.</footer>
     </main>
+
+    <script>
+      (function () {
+        var buttons = document.querySelectorAll(".langbar button");
+        function setLang(lang) {
+          document.documentElement.lang = lang;
+          document.querySelectorAll("[data-lang]").forEach(function (s) {
+            s.classList.toggle("active", s.getAttribute("data-lang") === lang);
+          });
+          buttons.forEach(function (b) {
+            b.setAttribute("aria-pressed", b.getAttribute("data-set") === lang ? "true" : "false");
+          });
+        }
+        buttons.forEach(function (b) {
+          b.addEventListener("click", function () { setLang(b.getAttribute("data-set")); });
+        });
+        setLang((navigator.language || "en").toLowerCase().indexOf("ja") === 0 ? "ja" : "en");
+      })();
+    </script>
   </body>
 </html>
