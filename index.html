@@ -3,51 +3,156 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>StepOpen</title>
-    <style>
-      :root { color-scheme: light dark; }
-      body {
-        margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif;
-        line-height: 1.8;
-        color: #1c1c1e;
-        background: #fff;
-        display: flex;
-        min-height: 100vh;
-        align-items: center;
-        justify-content: center;
+    <meta name="apple-itunes-app" content="app-id=6782597415" />
+    <title>StepOpen｜歩数でSNSをロック・解除するiPhoneアプリ</title>
+    <meta name="description" content="SNSや動画アプリを歩数でロック。目標歩数に届くと自動で解除される、iPhone向けデジタルデトックスアプリStepOpen。" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://rai-prs.github.io/stepopen-web/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="StepOpen｜朝のSNSは3,000歩のあと。" />
+    <meta property="og:description" content="目標歩数に届くまでSNSや動画をロック。2アプリまで無料。" />
+    <meta property="og:url" content="https://rai-prs.github.io/stepopen-web/" />
+    <meta property="og:image" content="https://rai-prs.github.io/stepopen-web/assets/today.png" />
+    <link rel="icon" href="./assets/app-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "StepOpen",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "description": "SNSや動画アプリを歩数でロックし、目標歩数に届くと解除するiPhoneアプリです。",
+        "downloadUrl": "https://apps.apple.com/jp/app/id6782597415",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        }
       }
-      .wrap { max-width: 520px; padding: 40px 24px; text-align: center; }
-      h1 { font-size: 30px; margin: 0 0 6px; }
-      p.tag { color: #8a8a8e; margin: 0 0 32px; }
-      .links { display: flex; flex-direction: column; gap: 12px; }
-      a.btn {
-        display: block;
-        padding: 15px;
-        border: 1px solid #e3e3e6;
-        border-radius: 14px;
-        text-decoration: none;
-        color: #1c1c1e;
-        font-weight: 600;
-        font-size: 16px;
-      }
-      footer { margin-top: 36px; color: #b0b0b5; font-size: 13px; }
-      @media (prefers-color-scheme: dark) {
-        body { color: #ececec; background: #000; }
-        a.btn { color: #ececec; border-color: #2c2c2e; }
-        p.tag, footer { color: #8a8a8e; }
-      }
-    </style>
+    </script>
   </head>
   <body>
-    <main class="wrap">
-      <h1>StepOpen</h1>
-      <p class="tag">歩いて、ひらく。</p>
-      <div class="links">
-        <a class="btn" href="./privacy.html">プライバシーポリシー</a>
-        <a class="btn" href="./terms.html">利用規約</a>
-      </div>
-      <footer>© 2026 StepOpen</footer>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="StepOpen ホーム">
+        <img src="./assets/app-icon.png" alt="" width="34" height="34" />
+        <span>StepOpen</span>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <a href="#how">使い方</a>
+        <a href="#stories">読みもの</a>
+        <a class="nav-download" href="https://apps.apple.com/jp/app/id6782597415">無料で入手 ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-gallery" aria-hidden="true">
+          <img class="hero-shot hero-shot-back" src="./assets/apps.png" alt="" />
+          <img class="hero-shot hero-shot-front" src="./assets/today.png" alt="" />
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">iPhone &amp; Apple Watch</p>
+          <h1 id="hero-title">StepOpen</h1>
+          <p class="hero-line">朝のSNSは、<br />3,000歩のあと。</p>
+          <p class="hero-description">つい開いてしまうSNSや動画をロック。自分で決めた歩数に届くと、ロックが外れます。</p>
+          <a class="primary-action" href="https://apps.apple.com/jp/app/id6782597415">App Storeで無料入手 <span aria-hidden="true">→</span></a>
+          <p class="hero-note">2アプリまで無料・登録不要・iOS 17以降</p>
+        </div>
+      </section>
+
+      <section class="statement" aria-label="設定例">
+        <p>たとえば、通勤の日。</p>
+        <h2>駅まで歩いてSNSを解除。<br />帰り道で動画も解除。</h2>
+      </section>
+
+      <section id="how" class="product-flow">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>歩数でアプリを制限する方法</h2>
+        </div>
+        <div class="flow-grid">
+          <article class="flow-item">
+            <span class="flow-number">01</span>
+            <h3>ロックするアプリを選ぶ</h3>
+            <p>スクリーンタイムと歩数の読み取りを許可し、制限したいアプリを選びます。地図や連絡用のアプリはそのまま使えます。</p>
+          </article>
+          <article class="flow-item">
+            <span class="flow-number">02</span>
+            <h3>解除する歩数を決める</h3>
+            <p>たとえばSNSは3,000歩、動画は5,000歩。アプリごとに、今日の合計歩数で目標を決めます。</p>
+          </article>
+          <article class="flow-item">
+            <span class="flow-number">03</span>
+            <h3>歩いてロックを解除</h3>
+            <p>今日の歩数が反映されると、目標に届いたアプリから使えます。急ぎのときは無料版でも1日1回、一時解除できます。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="screens" aria-label="StepOpenの画面">
+        <figure>
+          <img src="./assets/today.png" alt="今日の歩数、次の解除目標、ロック中と解除済みのアプリを表示するStepOpenの今日画面" loading="lazy" />
+          <figcaption><strong>今日</strong><span>あと何歩か、一目でわかる。</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/apps.png" alt="アプリごとに解除歩数を設定するStepOpenのアプリ画面" loading="lazy" />
+          <figcaption><strong>アプリ</strong><span>必要なものだけ、段階的に解除。</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/record.png" alt="歩数と達成日を振り返るStepOpenの記録画面" loading="lazy" />
+          <figcaption><strong>記録</strong><span>続いた日を、静かに積み上げる。</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="privacy-band">
+        <div>
+          <p class="eyebrow">Privacy first</p>
+          <h2>歩数も、選んだアプリも、あなたの端末の中に。</h2>
+        </div>
+        <p>歩数の確認とロック解除の判定は端末内で行います。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+      </section>
+
+      <section id="stories" class="stories">
+        <div class="section-heading">
+          <p class="eyebrow">Guides</p>
+          <h2>スマホとの距離を、少しずつ変える。</h2>
+        </div>
+        <div class="story-list">
+          <a href="./articles/iphone-sns-lock-steps.html">
+            <span>実践ガイド</span>
+            <strong>iPhoneのSNSを「歩くまで」ロックする方法</strong>
+            <time datetime="2026-12-20">2026.12.20</time>
+          </a>
+          <a href="./articles/screen-time-limit-not-working.html">
+            <span>比較</span>
+            <strong>スクリーンタイムを解除してしまう人へ。時間ではなく行動で区切る</strong>
+            <time datetime="2026-12-20">2026.12.20</time>
+          </a>
+          <a href="./articles/digital-detox-walking.html">
+            <span>7日間プラン</span>
+            <strong>朝のデジタルデトックスを散歩から始める</strong>
+            <time datetime="2026-12-20">2026.12.20</time>
+          </a>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <img src="./assets/app-icon.png" alt="StepOpenアプリアイコン" width="88" height="88" />
+        <h2>次に開くのは、歩いたあと。</h2>
+        <p>まずは、朝いちばんに開いてしまうアプリを1つ。</p>
+        <a class="primary-action inverse" href="https://apps.apple.com/jp/app/id6782597415">StepOpenを無料で試す <span aria-hidden="true">→</span></a>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <span>© 2026 StepOpen</span>
+      <div>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./terms.html">利用規約</a>
+        <a href="mailto:raix.creative@gmail.com">お問い合わせ</a>
+      </div>
+    </footer>
   </body>
 </html>

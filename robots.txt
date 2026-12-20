@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rai-prs.github.io/stepopen-web/sitemap.xml
